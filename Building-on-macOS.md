@@ -1,9 +1,9 @@
-There are a couple of dependencies required to build Lime on OS X.
+There are a couple of dependencies required to build Lime on macOS.
 
 
 ## Homebrew
 
-Homebrew (often referred as just `brew` to resemble its command) is a package manager for OS X. [This page](https://github.com/mxcl/homebrew/wiki/Installation) details how you can install Homebrew.  Make sure to run `brew doctor` before installing anything.
+Homebrew (often referred as just `brew` to resemble its command) is a package manager for macOS. [This page](https://github.com/mxcl/homebrew/wiki/Installation) details how you can install Homebrew.  Make sure to run `brew doctor` before installing anything.
 
 ## Installing dependencies
 
@@ -26,12 +26,12 @@ All external dependencies are now installed.  Continue on to the instructions on
 
 If you have problems installing `python3` try downloading the `.dmg` instead:
 
-For osx 10.6 or later:
+For macOS 10.6 or later:
 ```
 $ curl -O https://www.python.org/ftp/python/3.4.1/python-3.4.1-macosx10.6.dmg
 ```
 
-For osx 10.5:
+For macOS 10.5:
 ```
 $ curl -O https://www.python.org/ftp/python/3.4.1/python-3.4.1-macosx10.5.dmg
 ```
