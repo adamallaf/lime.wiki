@@ -9,7 +9,7 @@ The instructions here should be complete (if missing some platform specific deta
 - [CentOs 7](https://github.com/limetext/lime/wiki/Building-on-CentOS-7)
 - [Debian (Sid)](https://github.com/limetext/lime/wiki/Building-on-Debian-Sid)
 - [Fedora 21](https://github.com/limetext/lime/wiki/Building-on-Fedora-21)
-- [macOS](https://github.com/limetext/lime/wiki/Building-on-Mac-OS-X)
+- [macOS](https://github.com/limetext/lime/wiki/Building-on-macOS)
 - [Nix](https://github.com/limetext/lime/wiki/Building-on-Nix)
 - [Raspberry Pi 2](https://github.com/limetext/lime/wiki/Building-on-Raspberry-Pi-2)
 - [Ubuntu 14.04](https://github.com/limetext/lime/wiki/Building-on-Ubuntu-14.04)
